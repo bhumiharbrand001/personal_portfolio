@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Kumar Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/cinematic.css">
+    <link rel="stylesheet" href="css/particles.css">
+    <link rel="stylesheet" href="css/rotating-text.css">
+    <link rel="stylesheet" href="css/profile-image.css">
+    <link rel="stylesheet" href="css/success.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <link rel="stylesheet" href="css/cursor.css">
+    <link rel="stylesheet" href="css/bubble-menu.css">
+    <link rel="stylesheet" href="css/scrambled-text.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body data-theme="dark" style="overflow: hidden;">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">AR</div>
+            <div class="loader-spinner"></div>
+            <div class="loader-progress-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Animated Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span class="logo-text">Aman</span>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Aman Kumar</h1>
+                <p class="hero-subtitle">B.Tech Information Technology</p>
+                <p class="hero-description hero-title-rotate">
+                    <!-- The JS will inject the rotating text here -->
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="resume.pdf" download class="btn btn-secondary"><i class="fas fa-download"
+                            style="margin-right: 8px;"></i>Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-content">
+                        <i class="fas fa-code"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="mouse"></div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="scramble-hover" data-radius="80" data-duration="1000" data-scramble-chars=".:">I'm a
+                        passionate B.Tech Information
+                        Technology student at Chandigarh Engineering College, Mohali,
+                        with a strong foundation in computer science and a keen interest in full-stack development, web
+                        technologies, and software engineering.</p>
+                    <p class="scramble-hover" data-radius="80" data-duration="1000" data-scramble-chars=".:">I thrive on
+                        solving complex
+                        problems through code and enjoy building applications that make a
+                        real impact. With hands-on experience in various technologies and a commitment to continuous
+                        learning, I'm eager to contribute to innovative projects and grow as a developer.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3>20+</h3>
+                            <p>Technologies</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Dedication</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="profile-image-container pixel-transition" id="profilePixelContainer">
+                        <!-- First Content: The Profile Image -->
+                        <div class="pixel-content first-content">
+                            <img src="images/profile.png" alt="Aman Kumar" class="profile-image">
+                        </div>
+
+                        <!-- Second Content: The animated reveal content -->
+                        <div class="pixel-content second-content">
+                            <div class="second-content-inner">
+                                <p>Hi there!</p>
+                            </div>
+                        </div>
+
+                        <!-- Pixel Grid container injected by JS -->
+                        <div class="pixel-grid-container"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <!-- B.Tech -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="education-card">
+                            <div class="education-header">
+                                <h3>B.Tech in Information Technology</h3>
+                                <span class="education-year">2022 – 2026</span>
+                            </div>
+                            <p class="education-institution">Chandigarh Engineering College, Mohali (Landran)</p>
+                            <p class="education-details">Pursuing comprehensive studies in computer science, software
+                                development, and information systems.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intermediate -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="education-card">
+                            <div class="education-header">
+                                <h3>Intermediate (12th)</h3>
+                                <span class="education-year">2020 – 2022</span>
+                            </div>
+                            <p class="education-institution">MP College mohania</p>
+                            <p class="education-details">Completed senior secondary education with focus on science
+                                stream.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Matric -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="education-card">
+                            <div class="education-header">
+                                <h3>Matric (10th)</h3>
+                                <span class="education-year">2018 – 2020</span>
+                            </div>
+                            <p class="education-institution">Gyandeep Public School Kamarpur</p>
+                            <p class="education-details">Completed secondary education with strong academic performance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="category-title">Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Firebase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <a class="achievement-card" style="text-decoration: none; color: inherit; cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data Science & Analytics</h3>
+                    <p>Completed course on data science and analytics practices, methodologies, and tools. Gained
+                        essential skills for pursuing a career in the field.</p>
+                </a>
+
+                <a class="achievement-card" style="text-decoration: none; color: inherit; cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>Android App Development</h3>
+                    <p>Completed comprehensive Android development course covering mobile app design, development, and
+                        deployment using modern Android technologies.</p>
+                </a>
+
+                <a class="achievement-card" style="text-decoration: none; color: inherit; cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-drone"></i>
+                    </div>
+                    <h3>Building UAV & Machine Learning Models</h3>
+                    <p>Completed certification on behalf of DTS NMICPS TiHan Foundation, IIT Hyderabad in UAV
+                        development and machine learning applications.</p>
+                </a>
+
+                <a class="achievement-card" style="text-decoration: none; color: inherit; cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Smart India Hackathon 2024</h3>
+                    <p>Successfully participated in the Internal Smart India Hackathon 2024 held at Chandigarh Group of
+                        Colleges Landran.</p>
+                </a>
+
+                <a class="achievement-card" style="text-decoration: none; color: inherit; cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fab fa-angular"></i>
+                    </div>
+                    <h3>Angular Development</h3>
+                    <p>Successfully completed Angular development course by Infosys, mastering modern web application
+                        development with Angular framework.</p>
+                </a>
+
+                <a class="achievement-card" style="cursor: default;">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Problem Solver</h3>
+                    <p>Solved 100+ coding problems on competitive platforms</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-timeline">
+                <div class="exp-item">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <h3>Intern</h3>
+                                <span class="exp-period">Completed</span>
+                            </div>
+                            <p class="exp-company">Thinknext Technologies, Chandigarh</p>
+                            <ul class="exp-details">
+                                <li>Gained hands-on experience in software development</li>
+                                <li>Worked on real-world projects and industry best practices</li>
+                                <li>Enhanced technical skills and professional development</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-marker"></div>
+                    <div class="exp-content">
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <h3>B.Tech Student</h3>
+                                <span class="exp-period">2022 – Present (Final Year)</span>
+                            </div>
+                            <p class="exp-company">Chandigarh Engineering College, Mohali</p>
+                            <ul class="exp-details">
+                                <li>Currently pursuing final year of B.Tech in Information Technology</li>
+                                <li>Actively involved in academic projects and technical learning</li>
+                                <li>Building strong foundation in software development and engineering</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-intro">
+                <p>Here are some of my recent projects. More projects coming soon!</p>
+            </div>
+
+            <!-- Projects Grid - Large area for future projects -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/tower-blocks.png" alt="Tower Blocks Game" class="project-screenshot">
+                    </div>
+                    <div class="project-content">
+                        <h3>Tower Blocks Game</h3>
+                        <p>A fun stacking game built with JavaScript. Test your timing and precision as you stack blocks
+                            higher and higher!</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://tower-blocks-vert.vercel.app/" target="_blank" class="project-link">View
+                                Project</a>
+                            <a href="https://github.com/bhumiharbrand001" target="_blank"
+                                class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/chatbot.png" alt="Chat Bot" class="project-screenshot">
+                    </div>
+                    <div class="project-content">
+                        <h3>Chat Bot</h3>
+                        <p>A premium, royal-themed AI chat application powered by Google's Gemini API.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://chat-bot-zeta-nine.vercel.app/" target="_blank" class="project-link">View
+                                Project</a>
+                            <a href="https://github.com/bhumiharbrand001" target="_blank"
+                                class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/habit-tracker.png" alt="Daily Habit Tracker" class="project-screenshot">
+                    </div>
+                    <div class="project-content">
+                        <h3>Daily Habit Tracker</h3>
+                        <p>A beautiful, feature-rich web application for tracking daily habits with analytics, streaks,
+                            and celebrations.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://daily-habit-tracker-kappa.vercel.app/" target="_blank"
+                                class="project-link">View Project</a>
+                            <a href="https://github.com/bhumiharbrand001" target="_blank"
+                                class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/fileforge.png" alt="FileForge" class="project-screenshot">
+                    </div>
+                    <div class="project-content">
+                        <h3>FileForge</h3>
+                        <p>A complete, production-quality NO-API File Converter web application. All file processing
+                            happens 100% client-side in your browser - no uploads, no servers, complete privacy.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://file-forge-gamma.vercel.app/" target="_blank" class="project-link">View
+                                Project</a>
+                            <a href="https://github.com/bhumiharbrand001" target="_blank"
+                                class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/drive-mad.png" alt="Drive Mad" class="project-screenshot">
+                    </div>
+                    <div class="project-content">
+                        <h3>Drive Mad</h3>
+                        <p>A thrilling browser-based racing game where you navigate challenging obstacle courses with
+                            physics-based vehicle controls.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://drive-mad-flame.vercel.app/" target="_blank" class="project-link">View
+                                Project</a>
+                            <a href="https://github.com/bhumiharbrand001" target="_blank"
+                                class="project-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 - Placeholder for future projects -->
+                <div class="project-card placeholder">
+                    <div class="project-image">
+                        <div class="image-placeholder-project">
+                            <i class="fab fa-github"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>More Projects</h3>
+                        <p>Want to see more of my work? Visit my GitHub account to explore additional projects,
+                            contributions, and open-source work!</p>
+                        <div class="project-tags">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/bhumiharbrand001" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> Visit GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>amanraibuxar@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+91 7488791625</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Landran, Mohali, Punjab</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/aman-kumar-701140341</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://formsubmit.co/amanraibuxar@gmail.com" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aman Kumar</h3>
+                    <p>B.Tech Information Technology Student</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Social</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/bhumiharbrand001" target="_blank" title="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/aman-kumar-701140341/" target="_blank" title="LinkedIn"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/Itz_aman059" target="_blank" title="Twitter"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="mailto:amanraibuxar@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aman Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+
+    <!-- Scripts -->
+    <script src="js/rotating-text.js"></script>
+    <script src="js/scrambled-text.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/theme-toggle.js"></script>
+    <script src="js/cinematic.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/pixel-transition.js"></script>
+    <script src="js/bubble-menu.js"></script>
+    <script src="js/cursor.js"></script>
+</body>
+
+</html>
